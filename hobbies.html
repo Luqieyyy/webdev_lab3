@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Hobbies</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #e9f0ff, #ffffff);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .body_area {
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      max-width: 900px;
+      margin: 40px auto;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .body_area:hover {
+      transform: translateY(-5px);
+    }
+
+    .body_area h2 {
+      color: #003366;
+      margin-bottom: 25px;
+      font-size: 28px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .hobby-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .hobby-item {
+      background-color: #f4f7ff;
+      border-radius: 15px;
+      padding: 25px 20px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    }
+
+    .hobby-item:hover {
+      background-color: #dce8ff;
+      transform: scale(1.05);
+    }
+
+    .emoji {
+      font-size: 40px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .hobby-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: #003366;
+      margin-bottom: 8px;
+    }
+
+    .hobby-desc {
+      font-size: 15px;
+      color: #555;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .hobby-item:hover .hobby-desc {
+      opacity: 1;
+    }
+
+    footer.footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="logo_uthm.png" alt="UTHM Logo" width="200">
+      <h1>My Hobbies</h1>
+    </div>
+
+    <nav class="navigation">
+      <a href="index.html">Home</a>
+      <a href="biodata.html">Biodata</a>
+      <a href="hobbies.html" class="active">Hobbies</a>
+      <a href="campuslife.html">Campus Life</a>
+    </nav>
+
+    <div class="content">
+      <div class="body_area">
+        <h2>Things I Love to Do 💖</h2>
+        <ul class="hobby-list">
+          <li class="hobby-item">
+            <span class="emoji">🎧</span>
+            <div class="hobby-title">Listening to Music</div>
+            <div class="hobby-desc">I enjoy all kinds of music — it helps me relax and stay inspired while coding.</div>
+          </li>
+          <li class="hobby-item">
+            <span class="emoji">📸</span>
+            <div class="hobby-title">Photography</div>
+            <div class="hobby-desc">Capturing creative moments and beautiful places makes me appreciate small details in life.</div>
+          </li>
+          <li class="hobby-item">
+            <span class="emoji">💻</span>
+            <div class="hobby-title">Coding & UI Design</div>
+            <div class="hobby-desc">I love turning ideas into real projects with clean design and smooth functionality.</div>
+          </li>
+          <li class="hobby-item">
+            <span class="emoji">🌸</span>
+            <div class="hobby-title">Hanging Out with Friends</div>
+            <div class="hobby-desc">Laughing, chatting, and enjoying time together always refresh my mind.</div>
+          </li>
+          <li class="hobby-item">
+            <span class="emoji">🍜</span>
+            <div class="hobby-title">Trying New Food Spots</div>
+            <div class="hobby-desc">I love exploring new cafes and restaurants — especially those with unique vibes!</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <footer class="footer">
+      &copy; 2025 Luqman Bahrin | UTHM
+    </footer>
+  </div>
+</body>
+</html>

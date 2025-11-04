@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* --- Modern Styling for Biodata Page --- */
+    body {
+      background: linear-gradient(to bottom right, #e9f0ff, #ffffff);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .body_area {
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      max-width: 900px;
+      margin: 40px auto;
+      text-align: left;
+      transition: transform 0.3s ease;
+    }
+
+    .body_area:hover {
+      transform: translateY(-5px);
+    }
+
+    .body_area h2 {
+      color: #003366;
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 30px;
+      letter-spacing: 1px;
+    }
+
+    .profile-section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+
+    .profile-section img {
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .profile-section img:hover {
+      transform: scale(1.05);
+    }
+
+    .profile-section .photo {
+      width: 180px;
+      height: auto;
+    }
+
+    .profile-section .faculty-logo {
+      width: 140px;
+      height: auto;
+    }
+
+    .profile-section .uthm-logo {
+      width: 160px;
+      height: auto;
+    }
+
+    .body_area ul {
+      list-style: none;
+      font-size: 18px;
+      line-height: 1.9;
+      padding-left: 0;
+      margin-top: 10px;
+    }
+
+    .body_area li strong {
+      color: #004080;
+      width: 200px;
+      display: inline-block;
+    }
+
+    .body_area a {
+      color: #0066cc;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .body_area a:hover {
+      color: #ffcc00;
+    }
+
+    .footer {
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="logo_uthm.png" alt="UTHM Logo" width="200">
+      <h1>My Biodata</h1>
+    </div>
+
+    <nav class="navigation">
+      <a href="index.html">Home</a>
+      <a href="biodata.html" class="active">Biodata</a>
+      <a href="hobbies.html">Hobbies</a>
+      <a href="campuslife.html">Campus Life</a>
+    </nav>
+
+    <div class="content">
+      <div class="body_area">
+        <h2>Personal Information</h2>
+
+        <div class="profile-section">
+          <img src="luqman.jpg" alt="Luqman Photo" class="photo">
+          <img src="fsktmlogo.jpg" alt="FSKTM Logo" width="200" height="200" class="faculty-logo">
+          <img src="logo_uthm.png" alt="UTHM Logo" class="uthm-logo">
+        </div>
+
+        <ul>
+          <li><strong>Name:</strong> Muhammad Luqman Bin Bahrin</li>
+          <li><strong>Student ID:</strong> AI230278</li>
+          <li><strong>Course:</strong> Bachelor of Computer Science (Software Engineering)</li>
+          <li><strong>Faculty:</strong> 
+            <a href="https://fsktm.uthm.edu.my" target="_blank">Faculty of Computer Science and Information Technology (FSKTM)</a>
+          </li>
+          <li><strong>University:</strong> 
+            <a href="https://www.uthm.edu.my/en" target="_blank">Universiti Tun Hussein Onn Malaysia (UTHM)</a>
+          </li>
+          <li><strong>Email:</strong> 
+            <a href="mailto:luqmanbahrin2004@gmail.com">luqmanbahrin2004@gmail.com</a>
+          </li>
+          <li><strong>Hometown:</strong> Melaka</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer class="footer">
+      &copy; 2025 Luqman Bahrin | UTHM
+    </footer>
+  </div>
+</body>
+</html>
